@@ -1,8 +1,5 @@
 <h1 align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-hero.png" />
-    <img src="./assets/profile-hero.gif" width="100%" alt="Akshat Sharma" />
-  </picture>
+  <img src="./assets/profile-orbit.gif" width="100%" alt="Akshat Sharma" />
 </h1>
 
 <p align="center">
@@ -22,7 +19,7 @@ I’m a computer science undergraduate at JECRC University specializing in AI an
 
 A chart-first research platform for Indian equities. Explore end-of-day market data across stocks and sectors, with every calculation traceable to a source and date.
 
-[![EQUILYTICS dashboard with market breadth, index charts, and sector performance](https://raw.githubusercontent.com/Akshat1322/EQUILYTICS/main/docs/screenshots/dashboard_1440x900.png)](https://github.com/Akshat1322/EQUILYTICS)
+[![EQUILYTICS illustration with 3D market bars and a trend line](./assets/equilytics-market.png)](https://github.com/Akshat1322/EQUILYTICS)
 
 - **Market exploration** · Browse market breadth and sector rotation, screen equities, and track stocks on a watchlist.
 - **Data validation** · Daily ingestion stages and validates updates before promoting them to DuckDB.
