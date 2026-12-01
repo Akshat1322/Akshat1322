@@ -17,9 +17,6 @@
       50% { transform: scaleY(.79); }
     }
     @keyframes scan { to { stroke-dashoffset: -100; } }
-    @media (prefers-reduced-motion: reduce) {
-      .bar, .signal { animation: none; }
-    }
   </style>
   <defs>
     <linearGradient id="background" x2="0" y2="1" gradientUnits="objectBoundingBox">
