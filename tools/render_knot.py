@@ -91,6 +91,10 @@ def main():
     .orbit-pulse.alt {{ animation-duration: 5s; animation-delay: -2.1s; }}
     .star {{ animation: twinkle 3s ease-in-out infinite; }}
     .star.alt {{ animation-delay: -1.5s; }}
+    .floor-signal {{
+      stroke-dasharray: 19 81;
+      animation: orbit 4.3s linear infinite reverse;
+    }}
     @keyframes orbit {{ to {{ stroke-dashoffset: -100; }} }}
     @keyframes twinkle {{
       0%, 100% {{ opacity: .36; }}
@@ -117,11 +121,16 @@ def main():
     <clipPath id="rounded"><rect width="960" height="284" rx="16"/></clipPath>
     <path id="orbit-wide" pathLength="100" d="M502 179a213 72 -14 1 1 413 -103a213 72 -14 1 1 -413 103Z"/>
     <path id="orbit-tall" pathLength="100" d="M541 58a178 72 23 1 1 328 139a178 72 23 1 1 -328 -139Z"/>
+    <path id="floor" pathLength="100" d="M450 277L634 176H754L936 277"/>
   </defs>
   <g clip-path="url(#rounded)">
     <rect width="960" height="284" fill="url(#surface)"/>
     <ellipse cx="717" cy="142" rx="251" ry="206" fill="url(#glow)"/>
-    <rect x="452" width="508" height="284" fill="url(#grid)"/>
+    <rect x="452" width="508" height="284" fill="url(#grid)" opacity=".5"/>
+    <g fill="none" stroke="#6b82bd" stroke-opacity=".29">
+      <path d="M450 277l184-101M510 277l148-101M571 277l111-101M632 277l74-101M693 277l37-101M754 277V176M815 277l-61-101M875 277L754 176M936 277L754 176M478 262h430M520 239h347M556 219h276M588 202h213M614 187h160"/>
+      <use href="#floor" class="floor-signal" stroke="#6bf1df" stroke-opacity=".62" stroke-width="1.2"/>
+    </g>
     <g fill="none">
       <use href="#orbit-wide" stroke="#61dacd" stroke-opacity=".24"/>
       <use href="#orbit-tall" stroke="#b397ff" stroke-opacity=".3"/>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="116" viewBox="0 0 960 116">
+  <title>Real-Time Defect Detection</title>
+  <desc>Explainable computer vision</desc>
+  <style>
+  .signal {
+    stroke-dasharray: 13 87;
+    animation: transmit 3.4s linear infinite;
+  }
+  .signal.slow { animation-duration: 5s; animation-delay: -2s; }
+  .beacon { animation: glow 3s ease-in-out infinite; }
+  .beacon.alt { animation-delay: -1.5s; }
+  .sweep { animation: scan 3.7s ease-in-out infinite; }
+  @keyframes transmit { to { stroke-dashoffset: -100; } }
+  @keyframes glow {
+    0%, 100% { opacity: .38; }
+    50% { opacity: 1; }
+  }
+  @keyframes scan {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(62px); }
+  }
+</style>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#091225"/>
+      <stop offset="1" stop-color="#16142d"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#99efcc" stop-opacity=".17"/>
+      <stop offset="1" stop-color="#99efcc" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#86a9d3" fill-opacity=".25"/>
+    </pattern>
+    <clipPath id="frame"><rect width="960" height="116" rx="12"/></clipPath>
+    <linearGradient id="scan" x2="0" y2="1">
+      <stop stop-color="#99efcc" stop-opacity="0"/>
+      <stop offset="1" stop-color="#99efcc" stop-opacity=".52"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="116" fill="url(#background)"/>
+    <ellipse cx="725" cy="58" rx="263" ry="116" fill="url(#light)"/>
+    <rect x="430" width="530" height="116" fill="url(#dots)"/>
+    <rect x="8.5" y="8.5" width="943" height="99" rx="6" fill="none" stroke="#738fbe" stroke-opacity=".34"/>
+    <path d="M9 36V15Q9 9 15 9H44M916 107h29q6 0 6-6v-21" stroke="#99efcc" stroke-opacity=".75" fill="none"/>
+    <path d="M38 32h20" stroke="#99efcc" stroke-width="2" stroke-linecap="round"/>
+    <text x="37" y="70" fill="#f1f6ff" font-family="Segoe UI, system-ui, sans-serif" font-size="37" font-weight="730">Real-Time Defect Detection</text>
+    <text x="39" y="93" fill="#99efcc" font-family="Consolas, monospace" font-size="17">Explainable computer vision</text>
+    <g fill="none" stroke="#87efcc">
+      <path d="M556 40V23h17m73 0h17v17m0 36v17h-17m-73 0h-17V76M678 40V23h17m73 0h17v17m0 36v17h-17m-73 0h-17V76M800 40V23h17m73 0h17v17m0 36v17h-17m-73 0h-17V76" stroke-opacity=".53"/>
+      <path d="M571 83l35-47 40 47Zm123-43 37-9 37 34-37 17-37-17Zm120 20 35-23 42 15-21 28-40-7Z" stroke-opacity=".38"/>
+      <path d="M564 19h334v8H564Z" fill="url(#scan)" class="sweep" stroke="none"/>
+      <rect x="714" y="43" width="36" height="28" rx="4" stroke-width="2" class="beacon"/>
+      <circle cx="732" cy="57" r="4" fill="#b1ffdf" class="beacon alt" stroke="none"/>
+    </g>
+  </g>
+</svg>

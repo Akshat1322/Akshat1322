@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="116" viewBox="0 0 960 116">
+  <title>AWIP</title>
+  <desc>Machine learning workflows</desc>
+  <style>
+  .signal {
+    stroke-dasharray: 13 87;
+    animation: transmit 3.4s linear infinite;
+  }
+  .signal.slow { animation-duration: 5s; animation-delay: -2s; }
+  .beacon { animation: glow 3s ease-in-out infinite; }
+  .beacon.alt { animation-delay: -1.5s; }
+  .sweep { animation: scan 3.7s ease-in-out infinite; }
+  @keyframes transmit { to { stroke-dashoffset: -100; } }
+  @keyframes glow {
+    0%, 100% { opacity: .38; }
+    50% { opacity: 1; }
+  }
+  @keyframes scan {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(62px); }
+  }
+</style>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#091225"/>
+      <stop offset="1" stop-color="#16142d"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#c6b2ff" stop-opacity=".17"/>
+      <stop offset="1" stop-color="#c6b2ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#86a9d3" fill-opacity=".25"/>
+    </pattern>
+    <clipPath id="frame"><rect width="960" height="116" rx="12"/></clipPath>
+    <linearGradient id="scan" x2="0" y2="1">
+      <stop stop-color="#c6b2ff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#c6b2ff" stop-opacity=".52"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="116" fill="url(#background)"/>
+    <ellipse cx="725" cy="58" rx="263" ry="116" fill="url(#light)"/>
+    <rect x="430" width="530" height="116" fill="url(#dots)"/>
+    <rect x="8.5" y="8.5" width="943" height="99" rx="6" fill="none" stroke="#738fbe" stroke-opacity=".34"/>
+    <path d="M9 36V15Q9 9 15 9H44M916 107h29q6 0 6-6v-21" stroke="#c6b2ff" stroke-opacity=".75" fill="none"/>
+    <path d="M38 32h20" stroke="#c6b2ff" stroke-width="2" stroke-linecap="round"/>
+    <text x="37" y="70" fill="#f1f6ff" font-family="Segoe UI, system-ui, sans-serif" font-size="37" font-weight="730">AWIP</text>
+    <text x="39" y="93" fill="#c6b2ff" font-family="Consolas, monospace" font-size="17">Machine learning workflows</text>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path id="flow" pathLength="100" d="M522 58h102q22 0 37-20t35-20h69q25 0 39 20t40 20h61"/>
+      <path id="branch" pathLength="100" d="M522 58h102q22 0 37 20t35 20h69q25 0 39-20t40-20h61"/>
+      <use href="#flow" stroke="#ac96f3" stroke-opacity=".55" stroke-width="2"/>
+      <use href="#branch" stroke="#ac96f3" stroke-opacity=".55" stroke-width="2"/>
+      <use href="#flow" class="signal" stroke="#e5d8ff" stroke-width="3"/>
+      <use href="#branch" class="signal slow" stroke="#adffd9" stroke-width="3"/>
+      <path d="M525 49l9 9-9 9-9-9Zm374 0 9 9-9 9-9-9Z" fill="#1b2341" stroke="#c1abfa" stroke-width="2"/>
+      <circle class="beacon" cx="719" cy="18" r="4.5" fill="#d7c5ff"/>
+      <circle class="beacon alt" cx="749" cy="98" r="4.5" fill="#aefbe4"/>
+    </g>
+  </g>
+</svg>

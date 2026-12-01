@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="102" viewBox="0 0 960 102">
+  <title>Toolbox</title>
+  <desc>Data, modeling, evaluation, and interfaces.</desc>
+  <style>
+  .signal {
+    stroke-dasharray: 13 87;
+    animation: transmit 3.4s linear infinite;
+  }
+  .signal.slow { animation-duration: 5s; animation-delay: -2s; }
+  .beacon { animation: glow 3s ease-in-out infinite; }
+  .beacon.alt { animation-delay: -1.5s; }
+  .sweep { animation: scan 3.7s ease-in-out infinite; }
+  @keyframes transmit { to { stroke-dashoffset: -100; } }
+  @keyframes glow {
+    0%, 100% { opacity: .38; }
+    50% { opacity: 1; }
+  }
+  @keyframes scan {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(62px); }
+  }
+</style>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#091225"/>
+      <stop offset="1" stop-color="#16142d"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#90e7df" stop-opacity=".17"/>
+      <stop offset="1" stop-color="#90e7df" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#86a9d3" fill-opacity=".25"/>
+    </pattern>
+    <clipPath id="frame"><rect width="960" height="102" rx="12"/></clipPath>
+    <linearGradient id="scan" x2="0" y2="1">
+      <stop stop-color="#90e7df" stop-opacity="0"/>
+      <stop offset="1" stop-color="#90e7df" stop-opacity=".52"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="102" fill="url(#background)"/>
+    <ellipse cx="725" cy="51" rx="263" ry="102" fill="url(#light)"/>
+    <rect x="430" width="530" height="102" fill="url(#dots)"/>
+    <rect x="8.5" y="8.5" width="943" height="85" rx="6" fill="none" stroke="#738fbe" stroke-opacity=".34"/>
+    <path d="M9 36V15Q9 9 15 9H44M916 93h29q6 0 6-6v-21" stroke="#90e7df" stroke-opacity=".75" fill="none"/>
+    <g fill="none" stroke-linecap="round">
+      <path id="pipeline" pathLength="100" d="M58 43H902"/>
+      <use href="#pipeline" stroke="#5c7d9e" stroke-width="1.5" stroke-dasharray="3 5"/>
+      <use href="#pipeline" class="signal" stroke="#73f0dd" stroke-width="2.5"/>
+    </g>
+    <g transform="translate(140 43)">
+      <circle r="11" fill="#111d35" stroke="#76e9dd" stroke-width="1.5"/>
+      <circle r="4" class="beacon" fill="#76e9dd"/>
+      <text y="37" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-weight="650" font-size="27" fill="#e7f1ff">Data</text>
+    </g>
+    <g transform="translate(366 43)">
+      <circle r="11" fill="#111d35" stroke="#a9b9ff" stroke-width="1.5"/>
+      <circle r="4" class="beacon alt" fill="#a9b9ff"/>
+      <text y="37" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-weight="650" font-size="27" fill="#e7f1ff">Modeling</text>
+    </g>
+    <g transform="translate(592 43)">
+      <circle r="11" fill="#111d35" stroke="#c9b4ff" stroke-width="1.5"/>
+      <circle r="4" class="beacon" fill="#c9b4ff"/>
+      <text y="37" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-weight="650" font-size="27" fill="#e7f1ff">Evaluation</text>
+    </g>
+    <g transform="translate(818 43)">
+      <circle r="11" fill="#111d35" stroke="#9bf1cd" stroke-width="1.5"/>
+      <circle r="4" class="beacon alt" fill="#9bf1cd"/>
+      <text y="37" text-anchor="middle" font-family="Segoe UI, system-ui, sans-serif" font-weight="650" font-size="27" fill="#e7f1ff">Interfaces</text>
+    </g>
+  </g>
+</svg>
