@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="254" viewBox="0 0 960 254">
+  <title>Akshat Sharma</title>
+  <desc>Glowing pulses travel through a network of drifting orbital nodes.</desc>
+  <style>
+    .field { animation: float 8s ease-in-out infinite; }
+    .right { animation-duration: 7s; animation-delay: -3s; }
+    .signal {
+      stroke-dasharray: 13 87;
+      animation: travel 3s linear infinite;
+    }
+    .signal.alt { animation-delay: -1.25s; animation-duration: 4s; }
+    .node { animation: pulse 2.8s ease-in-out infinite; }
+    .node.alt { animation-delay: -1.4s; }
+    @keyframes float {
+      0%, 100% { transform: translate(0, 0); }
+      50% { transform: translate(8px, -11px); }
+    }
+    @keyframes travel { to { stroke-dashoffset: -100; } }
+    @keyframes pulse {
+      0%, 100% { opacity: .5; }
+      50% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .field, .signal, .node { animation: none; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#070e20"/>
+      <stop offset=".55" stop-color="#0e1329"/>
+      <stop offset="1" stop-color="#17132d"/>
+    </linearGradient>
+    <radialGradient id="aqua">
+      <stop stop-color="#017e87" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#017e87" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lavender">
+      <stop stop-color="#7050dc" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#7050dc" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 0 24 V 0 H 24" fill="none" stroke="#92a6d3" stroke-opacity=".11"/>
+    </pattern>
+    <linearGradient id="name" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d3e4f9"/>
+    </linearGradient>
+    <clipPath id="panel"><rect width="960" height="254" rx="16"/></clipPath>
+    <path id="orbit-left" pathLength="100" d="M27 179 C91 231 249 179 245 89 C239 21 83 29 37 92 C-18 162 147 195 233 133"/>
+    <path id="orbit-right" pathLength="100" d="M727 116 C779 54 929 16 948 78 C973 149 800 232 751 190 C705 149 854 74 931 134"/>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="960" height="254" fill="url(#background)"/>
+    <ellipse cx="164" cy="114" rx="250" ry="163" fill="url(#aqua)"/>
+    <ellipse cx="802" cy="117" rx="250" ry="170" fill="url(#lavender)"/>
+    <rect width="960" height="254" fill="url(#grid)"/>
+
+    <g class="field" fill="none">
+      <ellipse cx="140" cy="129" rx="96" ry="43" transform="rotate(-36 140 129)" stroke="#4bd9cc" opacity=".25"/>
+      <ellipse cx="140" cy="129" rx="96" ry="43" transform="rotate(25 140 129)" stroke="#4bd9cc" opacity=".21"/>
+      <use href="#orbit-left" stroke="#468f9f" opacity=".47"/>
+      <use href="#orbit-left" class="signal" stroke="#82f8e0" stroke-width="2" stroke-linecap="round"/>
+      <g fill="#adfaeb" stroke="#356f88" stroke-width="2">
+        <circle class="node" cx="37" cy="92" r="4.5"/>
+        <circle class="node alt" cx="140" cy="129" r="5"/>
+        <circle class="node" cx="233" cy="133" r="4"/>
+        <circle class="node alt" cx="59" cy="186" r="3.5"/>
+      </g>
+    </g>
+    <g class="field right" fill="none">
+      <ellipse cx="840" cy="130" rx="97" ry="43" transform="rotate(30 840 130)" stroke="#bbabff" opacity=".24"/>
+      <ellipse cx="840" cy="130" rx="97" ry="43" transform="rotate(-42 840 130)" stroke="#bbabff" opacity=".24"/>
+      <use href="#orbit-right" stroke="#8d7bd4" opacity=".55"/>
+      <use href="#orbit-right" class="signal alt" stroke="#d5c7ff" stroke-width="2" stroke-linecap="round"/>
+      <g fill="#ded1ff" stroke="#6255a9" stroke-width="2">
+        <circle class="node alt" cx="727" cy="116" r="4.5"/>
+        <circle class="node" cx="840" cy="130" r="5"/>
+        <circle class="node alt" cx="931" cy="134" r="4"/>
+        <circle class="node" cx="751" cy="190" r="3.5"/>
+      </g>
+    </g>
+
+    <path d="M454 82h52" stroke="#73e3d4" stroke-width="2" stroke-linecap="round"/>
+    <text x="480" y="139" text-anchor="middle" fill="url(#name)" font-family="Segoe UI, system-ui, sans-serif" font-size="59" font-weight="750">Akshat Sharma</text>
+    <text x="480" y="183" text-anchor="middle" fill="#aabfdf" font-family="Consolas, monospace" font-size="23">@Akshat1322</text>
+    <rect x="10.5" y="10.5" width="939" height="233" rx="9" fill="none" stroke="#839bc6" stroke-opacity=".27"/>
+  </g>
+</svg>
