@@ -22,7 +22,7 @@ I’m a computer science undergraduate at JECRC University specializing in AI an
 
 A chart-first research platform for Indian equities. Explore end-of-day market data across stocks and sectors, with every calculation traceable to a source and date.
 
-[![Animated EQUILYTICS illustration with 3D market bars and a trend line](https://raw.githubusercontent.com/Akshat1322/Akshat1322/4122557f64630c0839d24fa0ffe41dfdd25cca4d/assets/equilytics-market.svg)](https://github.com/Akshat1322/EQUILYTICS)
+[![EQUILYTICS market flyover with a neon scan across illustrative 3D candlesticks](https://raw.githubusercontent.com/Akshat1322/Akshat1322/6cb37db6fd4ea62244104de0aed709e8f65d4869/assets/equilytics-flyover.svg)](https://github.com/Akshat1322/EQUILYTICS)
 
 - **Market exploration** · Browse market breadth and sector rotation, screen equities, and track stocks on a watchlist.
 - **Data validation** · Daily ingestion stages and validates updates before promoting them to DuckDB.
@@ -86,8 +86,8 @@ EfficientNetB0 classifies industrial surface defects, with Grad-CAM overlays tha
 <details>
 <summary>How the animations work</summary>
 
-The banner projects neon gates at different depths and interpolates their SVG paths to create the sensation of flying through a tunnel. SVG and CSS animations also drive the star trails, chart bars, and project illustrations.
+The banner projects neon gates at different depths and interpolates their SVG paths to create the sensation of flying through a tunnel. The EQUILYTICS panel projects an illustrative candlestick series in 3D, with a scan plane and a light pulse along the closing prices.
 
-[Tunnel projection and animation](https://github.com/Akshat1322/Akshat1322/blob/main/tools/render_tunnel.py) &nbsp;·&nbsp; [SVG panels and contribution snapshot](https://github.com/Akshat1322/Akshat1322/blob/main/tools/render_panels.py)
+[Tunnel generator](https://github.com/Akshat1322/Akshat1322/blob/main/tools/render_tunnel.py) &nbsp;·&nbsp; [Market flyover generator](https://github.com/Akshat1322/Akshat1322/blob/main/tools/render_market.py) &nbsp;·&nbsp; [SVG panels and contribution snapshot](https://github.com/Akshat1322/Akshat1322/blob/main/tools/render_panels.py)
 
 </details>
