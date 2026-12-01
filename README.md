@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://raw.githubusercontent.com/Akshat1322/Akshat1322/0d7a8afd7d9bd8410aea8281388dab198dcd3d7a/assets/profile-tunnel.svg" width="100%" alt="Akshat Sharma" />
+  <img src="https://raw.githubusercontent.com/Akshat1322/Akshat1322/649487c9081faea310813b595aca26d5ac109ee1/assets/profile-crystals.svg" width="100%" alt="Akshat Sharma" />
 </h1>
 
 <p align="center">
@@ -86,8 +86,8 @@ EfficientNetB0 classifies industrial surface defects, with Grad-CAM overlays tha
 <details>
 <summary>How the animations work</summary>
 
-The banner projects neon gates at different depths and interpolates their SVG paths to create the sensation of flying through a tunnel. The EQUILYTICS panel projects an illustrative candlestick series in 3D, with a scan plane and a light pulse along the closing prices.
+The banner projects two rotating 3D crystals into animated SVG paths. Their faces change brightness as they turn, and a ribbon of light flows behind them. The EQUILYTICS panel projects an illustrative candlestick series in 3D, with a scan plane and a light pulse along the closing prices.
 
-[Tunnel generator](https://github.com/Akshat1322/Akshat1322/blob/main/tools/render_tunnel.py) &nbsp;·&nbsp; [Market flyover generator](https://github.com/Akshat1322/Akshat1322/blob/main/tools/render_market.py) &nbsp;·&nbsp; [SVG panels and contribution snapshot](https://github.com/Akshat1322/Akshat1322/blob/main/tools/render_panels.py)
+[Crystal banner generator](https://github.com/Akshat1322/Akshat1322/blob/main/tools/render_crystals.py) &nbsp;·&nbsp; [Market flyover generator](https://github.com/Akshat1322/Akshat1322/blob/main/tools/render_market.py) &nbsp;·&nbsp; [SVG panels and contribution snapshot](https://github.com/Akshat1322/Akshat1322/blob/main/tools/render_panels.py)
 
 </details>
