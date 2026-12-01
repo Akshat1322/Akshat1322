@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://raw.githubusercontent.com/Akshat1322/Akshat1322/4b857a7c351f131f8672fd07426a4e85a1daffd9/assets/profile-knot.svg" width="100%" alt="Akshat Sharma" />
+  <img src="https://raw.githubusercontent.com/Akshat1322/Akshat1322/4122557f64630c0839d24fa0ffe41dfdd25cca4d/assets/profile-knot.svg" width="100%" alt="Akshat Sharma" />
 </h1>
 
 <p align="center">
@@ -7,19 +7,22 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/akshat-sharma-7183b7288/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:akshatsharma1322ags@gmail.com">Email</a>
+  <a href="#flagship">Flagship</a> &nbsp;·&nbsp;
+  <a href="#selected-work">Selected work</a> &nbsp;·&nbsp;
+  <a href="#toolbox">Toolbox</a> &nbsp;·&nbsp;
+  <a href="#activity">Activity</a> &nbsp;·&nbsp;
+  <a href="#connect">Connect</a>
 </p>
 
 I’m a computer science undergraduate at JECRC University specializing in AI and ML. I build data pipelines, evaluation tools, and interfaces that make results easier to inspect.
 
-## Featured project
+## Flagship
 
 ### EQUILYTICS
 
 A chart-first research platform for Indian equities. Explore end-of-day market data across stocks and sectors, with every calculation traceable to a source and date.
 
-[![Animated EQUILYTICS illustration with 3D market bars and a trend line](https://raw.githubusercontent.com/Akshat1322/Akshat1322/9cfea534a40ccf3237be061cdaa3a780a27e0795/assets/equilytics-market.svg)](https://github.com/Akshat1322/EQUILYTICS)
+[![Animated EQUILYTICS illustration with 3D market bars and a trend line](https://raw.githubusercontent.com/Akshat1322/Akshat1322/4122557f64630c0839d24fa0ffe41dfdd25cca4d/assets/equilytics-market.svg)](https://github.com/Akshat1322/EQUILYTICS)
 
 - **Market exploration** · Browse market breadth and sector rotation, screen equities, and track stocks on a watchlist.
 - **Data validation** · Daily ingestion stages and validates updates before promoting them to DuckDB.
@@ -27,20 +30,29 @@ A chart-first research platform for Indian equities. Explore end-of-day market d
 
 `Next.js` · `TypeScript` · `D3` · `TradingView Lightweight Charts` · `Python` · `FastAPI` · `DuckDB`
 
-[**View source →**](https://github.com/Akshat1322/EQUILYTICS) &nbsp;·&nbsp;
-[Research log](https://github.com/Akshat1322/EQUILYTICS/blob/main/docs/RESEARCH_LOG.md) &nbsp;·&nbsp;
-[Calculation formulas](https://github.com/Akshat1322/EQUILYTICS/blob/main/backend/docs/formulas.md)
+[**View source →**](https://github.com/Akshat1322/EQUILYTICS) &nbsp;·&nbsp; [Research log](https://github.com/Akshat1322/EQUILYTICS/blob/main/docs/RESEARCH_LOG.md) &nbsp;·&nbsp; [Calculation formulas](https://github.com/Akshat1322/EQUILYTICS/blob/main/backend/docs/formulas.md)
 
-[![EQUILYTICS stars](https://img.shields.io/github/stars/Akshat1322/EQUILYTICS?style=flat-square&color=46dfcd&label=stars)](https://github.com/Akshat1322/EQUILYTICS/stargazers)
-[![EQUILYTICS last commit](https://img.shields.io/github/last-commit/Akshat1322/EQUILYTICS/main?style=flat-square&color=a99cf5)](https://github.com/Akshat1322/EQUILYTICS/commits/main/)
+[![EQUILYTICS stars](https://img.shields.io/github/stars/Akshat1322/EQUILYTICS?style=flat-square&color=46dfcd&label=stars)](https://github.com/Akshat1322/EQUILYTICS/stargazers) [![EQUILYTICS last commit](https://img.shields.io/github/last-commit/Akshat1322/EQUILYTICS/main?style=flat-square&color=a99cf5)](https://github.com/Akshat1322/EQUILYTICS/commits/main/)
 
 ## Selected work
 
-| Project | What it does | Explore |
-| :--- | :--- | :--- |
-| **Vigil** | Monitors LLM behavior against locked baselines using a 100-prompt evaluation suite and statistical drift tests. | [Source](https://github.com/Akshat1322/vigil) · [Demo](https://vigil-nu-seven.vercel.app/) |
-| **AWIP** | Profiles uploaded datasets, benchmarks ML pipelines, explains predictions with SHAP, and exports a notebook and FastAPI starter. | [Source](https://github.com/Akshat1322/-Adaptive-Workflow-Intelligence-Platform) · [Demo](https://adaptive-workflow-intelligence-plat-kappa.vercel.app/) |
-| **Real-Time Defect Detection** | Classifies industrial surface defects with EfficientNetB0 and highlights image regions with Grad-CAM. | [Source](https://github.com/Akshat1322/Real-time-defect-detection-system) |
+[![Vigil · LLM behavior monitoring](https://raw.githubusercontent.com/Akshat1322/Akshat1322/4122557f64630c0839d24fa0ffe41dfdd25cca4d/assets/vigil-panel.svg)](https://github.com/Akshat1322/vigil)
+
+A 100-prompt evaluation suite detects changes in LLM behavior against locked baselines using statistical drift tests.
+
+[Source](https://github.com/Akshat1322/vigil) &nbsp;·&nbsp; [Live demo](https://vigil-nu-seven.vercel.app/)
+
+[![AWIP · Machine learning workflows](https://raw.githubusercontent.com/Akshat1322/Akshat1322/4122557f64630c0839d24fa0ffe41dfdd25cca4d/assets/awip-panel.svg)](https://github.com/Akshat1322/-Adaptive-Workflow-Intelligence-Platform)
+
+Upload a dataset, compare ML pipelines, and inspect SHAP explanations. Export a notebook and a FastAPI starter to take the workflow further.
+
+[Source](https://github.com/Akshat1322/-Adaptive-Workflow-Intelligence-Platform) &nbsp;·&nbsp; [Live demo](https://adaptive-workflow-intelligence-plat-kappa.vercel.app/)
+
+[![Real-Time Defect Detection · Explainable computer vision](https://raw.githubusercontent.com/Akshat1322/Akshat1322/4122557f64630c0839d24fa0ffe41dfdd25cca4d/assets/vision-panel.svg)](https://github.com/Akshat1322/Real-time-defect-detection-system)
+
+EfficientNetB0 classifies industrial surface defects, with Grad-CAM overlays that show which regions influenced each prediction.
+
+[Source](https://github.com/Akshat1322/Real-time-defect-detection-system)
 
 <details>
 <summary>More ML and optimization projects</summary>
@@ -50,4 +62,32 @@ A chart-first research platform for Indian equities. Explore end-of-day market d
 
 </details>
 
-[All repositories →](https://github.com/Akshat1322?tab=repositories)
+## Toolbox
+
+![Animated workflow from data and modeling through evaluation to interfaces](https://raw.githubusercontent.com/Akshat1322/Akshat1322/4122557f64630c0839d24fa0ffe41dfdd25cca4d/assets/toolbox-panel.svg)
+
+| Stage | Tools |
+| :--- | :--- |
+| **Data** | Python · SQL · DuckDB · pandas |
+| **Modeling** | PyTorch · scikit-learn · XGBoost · OR-Tools |
+| **Evaluation** | SHAP · Grad-CAM · Optuna · MLflow |
+| **Interfaces** | FastAPI · Next.js · TypeScript · D3 · Streamlit |
+
+## Activity
+
+![Animated snapshot of Akshat Sharma’s GitHub contribution calendar](https://raw.githubusercontent.com/Akshat1322/Akshat1322/4122557f64630c0839d24fa0ffe41dfdd25cca4d/assets/activity-panel.svg)
+
+[![GitHub followers](https://img.shields.io/github/followers/Akshat1322?style=flat-square&color=46dfcd)](https://github.com/Akshat1322?tab=followers) [![Stars across public repositories](https://img.shields.io/github/stars/Akshat1322?style=flat-square&color=a99cf5)](https://github.com/Akshat1322?tab=repositories)
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/akshat-sharma-7183b7288/) &nbsp;·&nbsp; [Email](mailto:akshatsharma1322ags@gmail.com) &nbsp;·&nbsp; [All repositories](https://github.com/Akshat1322?tab=repositories)
+
+<details>
+<summary>How the animations work</summary>
+
+The banner rotates a 3D torus knot, projects its mesh into 2D, and interpolates the projected coordinates as SVG paths. CSS moves the light pulses, chart bars, and project illustrations inside the embedded SVGs.
+
+[3D mesh and projection](https://github.com/Akshat1322/Akshat1322/blob/main/tools/render_knot.py) &nbsp;·&nbsp; [SVG panels and contribution snapshot](https://github.com/Akshat1322/Akshat1322/blob/main/tools/render_panels.py)
+
+</details>
