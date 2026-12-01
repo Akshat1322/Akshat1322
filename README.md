@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://raw.githubusercontent.com/Akshat1322/Akshat1322/4122557f64630c0839d24fa0ffe41dfdd25cca4d/assets/profile-knot.svg" width="100%" alt="Akshat Sharma" />
+  <img src="https://raw.githubusercontent.com/Akshat1322/Akshat1322/0d7a8afd7d9bd8410aea8281388dab198dcd3d7a/assets/profile-tunnel.svg" width="100%" alt="Akshat Sharma" />
 </h1>
 
 <p align="center">
@@ -86,8 +86,8 @@ EfficientNetB0 classifies industrial surface defects, with Grad-CAM overlays tha
 <details>
 <summary>How the animations work</summary>
 
-The banner rotates a 3D torus knot, projects its mesh into 2D, and interpolates the projected coordinates as SVG paths. CSS moves the light pulses, chart bars, and project illustrations inside the embedded SVGs.
+The banner projects neon gates at different depths and interpolates their SVG paths to create the sensation of flying through a tunnel. SVG and CSS animations also drive the star trails, chart bars, and project illustrations.
 
-[3D mesh and projection](https://github.com/Akshat1322/Akshat1322/blob/main/tools/render_knot.py) &nbsp;·&nbsp; [SVG panels and contribution snapshot](https://github.com/Akshat1322/Akshat1322/blob/main/tools/render_panels.py)
+[Tunnel projection and animation](https://github.com/Akshat1322/Akshat1322/blob/main/tools/render_tunnel.py) &nbsp;·&nbsp; [SVG panels and contribution snapshot](https://github.com/Akshat1322/Akshat1322/blob/main/tools/render_panels.py)
 
 </details>
