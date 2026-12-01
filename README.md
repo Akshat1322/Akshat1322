@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://raw.githubusercontent.com/Akshat1322/Akshat1322/9cfea534a40ccf3237be061cdaa3a780a27e0795/assets/profile-banner.svg" width="100%" alt="Akshat Sharma" />
+  <img src="https://raw.githubusercontent.com/Akshat1322/Akshat1322/4b857a7c351f131f8672fd07426a4e85a1daffd9/assets/profile-knot.svg" width="100%" alt="Akshat Sharma" />
 </h1>
 
 <p align="center">
