@@ -18,7 +18,7 @@ I’m a computer science undergraduate at JECRC University specializing in AI an
 
 ## Flagship
 
-### EQUILYTICS
+### EQUILYTICS (Currently Building)
 
 A chart-first research platform for Indian equities. Explore end-of-day market data across stocks and sectors, with every calculation traceable to a source and date.
 
